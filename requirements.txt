@@ -1,7 +1,0 @@
-pandas
-numpy
-python-dotenv
-pytest
-yfinance
-# Only when you move to live trading with Zerodha:
-# kiteconnect
